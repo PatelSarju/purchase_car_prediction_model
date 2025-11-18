@@ -1,0 +1,501 @@
+Age,Annual_Income,Gender,Married,Education,City,Credit_Score,Buys_Car
+58.0,47350.0,,Yes,Master,New York,328.0,0
+48.0,113008.0,Female,Yes,Bachelor,Houston,,1
+34.0,114297.0,Female,No,Master,New York,378.0,1
+62.0,45351.0,Female,Yes,Master,Phoenix,758.0,1
+27.0,108668.0,,Yes,High School,Houston,,1
+40.0,35305.0,Male,No,Master,Chicago,781.0,1
+58.0,95353.0,Female,Yes,Master,Chicago,729.0,1
+38.0,96797.0,Female,No,PhD,New York,584.0,1
+42.0,85953.0,Female,No,PhD,New York,815.0,1
+30.0,77458.0,Male,,Bachelor,Phoenix,398.0,1
+30.0,40358.0,Female,No,PhD,Phoenix,696.0,1
+43.0,23267.0,Female,No,PhD,Los Angeles,788.0,1
+55.0,102745.0,Female,No,PhD,Phoenix,338.0,0
+59.0,109588.0,,No,PhD,Los Angeles,570.0,0
+43.0,58513.0,Male,No,,Houston,456.0,1
+22.0,46092.0,Male,Yes,PhD,New York,374.0,0
+41.0,31338.0,Male,Yes,High School,Houston,429.0,1
+21.0,20412.0,Male,Yes,High School,Phoenix,383.0,0
+43.0,27543.0,Male,Yes,PhD,Houston,321.0,1
+63.0,53496.0,Male,No,Master,Houston,758.0,1
+49.0,,Male,Yes,High School,,838.0,1
+57.0,109084.0,Female,No,Master,Phoenix,681.0,1
+21.0,112920.0,Female,Yes,Master,Houston,739.0,1
+40.0,64425.0,,Yes,PhD,Los Angeles,320.0,1
+52.0,58756.0,Male,Yes,Bachelor,Phoenix,602.0,1
+31.0,38888.0,Female,No,PhD,Houston,383.0,0
+41.0,55735.0,,Yes,Bachelor,Phoenix,752.0,1
+63.0,67295.0,Male,No,Bachelor,Chicago,686.0,1
+44.0,103042.0,Male,No,PhD,Los Angeles,806.0,1
+46.0,105999.0,Female,Yes,PhD,Houston,556.0,1
+61.0,37955.0,Female,Yes,Bachelor,Chicago,,1
+47.0,57841.0,Female,Yes,PhD,Chicago,461.0,1
+35.0,90640.0,Female,No,Bachelor,Phoenix,462.0,1
+34.0,85510.0,,Yes,Master,Chicago,823.0,1
+63.0,54911.0,Male,No,PhD,Los Angeles,570.0,0
+22.0,79031.0,Female,No,Master,Los Angeles,791.0,1
+56.0,108726.0,Male,Yes,High School,,507.0,1
+26.0,27357.0,Male,Yes,Master,Los Angeles,838.0,1
+40.0,52479.0,Female,No,Master,Chicago,359.0,1
+,81476.0,Female,No,Bachelor,Los Angeles,729.0,1
+58.0,64811.0,Male,No,,Phoenix,608.0,0
+37.0,,Male,Yes,PhD,New York,819.0,1
+,40150.0,Male,No,Bachelor,Chicago,326.0,0
+44.0,91180.0,Female,Yes,High School,New York,498.0,1
+33.0,63286.0,Female,No,PhD,Chicago,686.0,1
+28.0,88450.0,Female,No,High School,Phoenix,648.0,1
+45.0,41352.0,Female,,Master,New York,835.0,1
+21.0,75069.0,Female,No,PhD,Houston,677.0,1
+39.0,34397.0,Male,Yes,PhD,,826.0,1
+47.0,61555.0,,Yes,High School,Houston,452.0,1
+26.0,66959.0,Male,No,PhD,New York,505.0,1
+63.0,20728.0,Male,Yes,PhD,Houston,754.0,1
+27.0,,Male,Yes,PhD,Houston,572.0,1
+54.0,86234.0,Female,No,Master,New York,535.0,0
+33.0,59954.0,Female,Yes,High School,Phoenix,820.0,1
+36.0,67280.0,Female,Yes,PhD,Houston,800.0,1
+55.0,99459.0,Male,Yes,Bachelor,Houston,416.0,1
+59.0,36779.0,Male,No,Bachelor,Phoenix,685.0,0
+23.0,83932.0,Male,Yes,Bachelor,Houston,643.0,1
+21.0,92936.0,Male,No,Bachelor,Houston,694.0,1
+25.0,44466.0,Male,No,Master,,363.0,0
+61.0,56939.0,Male,Yes,PhD,Los Angeles,371.0,1
+23.0,89896.0,Female,Yes,High School,Phoenix,573.0,1
+48.0,55270.0,Female,Yes,PhD,Houston,619.0,1
+37.0,79163.0,Female,No,Master,Phoenix,637.0,1
+45.0,102637.0,Female,Yes,Bachelor,Chicago,665.0,1
+63.0,71934.0,Male,,Master,Chicago,794.0,1
+53.0,84895.0,Male,Yes,PhD,Houston,465.0,1
+29.0,52307.0,Female,Yes,High School,Phoenix,843.0,1
+55.0,74098.0,Male,Yes,Master,Phoenix,310.0,1
+33.0,80921.0,Female,No,High School,Phoenix,600.0,1
+50.0,25486.0,Female,No,Master,Los Angeles,401.0,0
+34.0,28335.0,Female,Yes,High School,Chicago,724.0,1
+27.0,106900.0,Male,Yes,High School,Phoenix,691.0,1
+33.0,109112.0,Female,Yes,Bachelor,Phoenix,513.0,1
+42.0,117203.0,Female,Yes,High School,Los Angeles,,1
+59.0,31130.0,Female,No,Bachelor,Los Angeles,700.0,0
+40.0,107508.0,Male,Yes,PhD,Phoenix,345.0,1
+35.0,80566.0,Male,No,PhD,New York,762.0,1
+,86703.0,Female,No,Bachelor,Phoenix,609.0,0
+37.0,47192.0,Male,Yes,Bachelor,Phoenix,385.0,1
+43.0,21062.0,Male,No,Master,Los Angeles,391.0,0
+45.0,104076.0,Male,No,Master,Los Angeles,541.0,1
+44.0,109780.0,Male,No,,Phoenix,301.0,1
+64.0,41545.0,Male,No,PhD,Phoenix,524.0,0
+60.0,41689.0,Male,Yes,Master,Phoenix,415.0,0
+48.0,31174.0,Male,Yes,High School,Los Angeles,402.0,1
+34.0,108461.0,Male,No,High School,Phoenix,493.0,1
+64.0,29348.0,Male,Yes,Master,Phoenix,465.0,0
+20.0,43714.0,Male,Yes,High School,Houston,389.0,0
+44.0,58102.0,Female,Yes,PhD,New York,421.0,1
+26.0,94460.0,Female,Yes,,Chicago,442.0,1
+28.0,109930.0,Male,Yes,PhD,New York,405.0,1
+43.0,26801.0,Female,No,Bachelor,Houston,727.0,1
+20.0,92267.0,Female,Yes,Bachelor,Chicago,604.0,1
+63.0,68136.0,Male,Yes,Bachelor,Phoenix,616.0,1
+27.0,43625.0,Male,Yes,,Houston,308.0,1
+43.0,102873.0,Male,Yes,High School,Phoenix,372.0,1
+30.0,92592.0,,No,Master,Los Angeles,658.0,1
+36.0,97052.0,Female,,High School,Houston,522.0,1
+27.0,64261.0,Male,No,PhD,Los Angeles,715.0,1
+54.0,21542.0,Male,No,,Houston,669.0,0
+,41677.0,Male,Yes,High School,Houston,563.0,0
+52.0,66732.0,Female,No,PhD,Los Angeles,617.0,0
+24.0,70343.0,Female,Yes,Bachelor,Chicago,383.0,1
+61.0,59081.0,Female,Yes,Bachelor,New York,617.0,1
+58.0,82856.0,Female,,,Phoenix,410.0,1
+60.0,113105.0,Male,Yes,Master,Houston,550.0,1
+47.0,108858.0,Male,Yes,PhD,Phoenix,682.0,1
+26.0,,Male,No,PhD,Los Angeles,306.0,0
+28.0,103460.0,Male,No,High School,Phoenix,758.0,1
+27.0,108092.0,Female,No,Master,Los Angeles,383.0,1
+31.0,74693.0,Female,No,Bachelor,Phoenix,507.0,1
+53.0,46962.0,Male,Yes,Master,New York,689.0,1
+,48295.0,Male,No,PhD,New York,613.0,0
+42.0,33807.0,Female,Yes,PhD,New York,321.0,1
+43.0,62348.0,Male,No,,New York,709.0,1
+56.0,46432.0,Female,Yes,High School,New York,814.0,1
+54.0,103285.0,,Yes,PhD,New York,426.0,1
+63.0,111792.0,Male,No,Bachelor,Los Angeles,313.0,0
+59.0,77854.0,Male,Yes,Bachelor,Houston,311.0,1
+41.0,60262.0,Male,Yes,Master,Phoenix,386.0,1
+46.0,57080.0,Male,No,PhD,New York,823.0,1
+54.0,21324.0,Male,,PhD,Los Angeles,836.0,1
+20.0,111267.0,,No,Bachelor,Los Angeles,,0
+54.0,55909.0,Female,No,Bachelor,,542.0,0
+56.0,109339.0,Female,No,PhD,Houston,421.0,0
+33.0,39870.0,Female,Yes,High School,Phoenix,446.0,1
+22.0,54578.0,Female,Yes,PhD,Houston,655.0,1
+20.0,92124.0,Female,Yes,PhD,Chicago,608.0,1
+24.0,,Male,No,Bachelor,Los Angeles,587.0,0
+45.0,45289.0,Male,Yes,Bachelor,Chicago,606.0,1
+33.0,75129.0,Female,No,High School,New York,848.0,1
+58.0,113714.0,Male,No,High School,New York,651.0,1
+46.0,114246.0,Female,Yes,Master,Houston,611.0,1
+28.0,35485.0,,No,PhD,Phoenix,358.0,0
+34.0,64482.0,Male,Yes,Bachelor,Chicago,334.0,1
+34.0,106188.0,Male,Yes,High School,Phoenix,744.0,1
+45.0,24748.0,Male,Yes,Master,Houston,392.0,1
+61.0,106769.0,Female,Yes,Master,New York,506.0,1
+32.0,29435.0,Male,Yes,Bachelor,Phoenix,652.0,1
+51.0,,Female,No,Bachelor,Phoenix,631.0,0
+58.0,50355.0,Female,No,Master,New York,458.0,0
+51.0,75771.0,Female,No,High School,Chicago,323.0,0
+23.0,77799.0,Male,Yes,Master,New York,703.0,1
+49.0,33116.0,Male,Yes,PhD,Phoenix,815.0,1
+56.0,45470.0,Female,Yes,PhD,Chicago,,1
+42.0,62344.0,Male,No,Bachelor,Chicago,681.0,1
+58.0,62918.0,Male,Yes,High School,New York,831.0,1
+64.0,72224.0,Male,No,High School,Phoenix,,0
+34.0,59298.0,Female,No,PhD,Houston,719.0,1
+62.0,100219.0,Female,Yes,Master,Phoenix,549.0,1
+48.0,81629.0,Male,Yes,,Los Angeles,416.0,1
+55.0,86040.0,Female,No,Master,Houston,811.0,1
+32.0,119518.0,Male,Yes,Master,Chicago,634.0,1
+51.0,119835.0,Male,No,Master,Houston,717.0,1
+26.0,48016.0,Male,Yes,High School,Chicago,594.0,1
+41.0,,Male,Yes,PhD,Chicago,670.0,1
+47.0,53591.0,Female,,High School,Houston,485.0,1
+21.0,102848.0,Female,Yes,PhD,,545.0,1
+61.0,87641.0,Female,,,Chicago,567.0,0
+64.0,56395.0,Male,Yes,Bachelor,Los Angeles,536.0,1
+25.0,42700.0,Male,No,Master,Phoenix,829.0,1
+47.0,54620.0,Male,No,PhD,Phoenix,320.0,1
+47.0,40559.0,Female,Yes,PhD,Los Angeles,819.0,1
+63.0,113045.0,Male,No,PhD,Houston,399.0,0
+63.0,113396.0,Female,Yes,Master,New York,777.0,1
+39.0,81642.0,Female,Yes,Master,New York,597.0,1
+49.0,96539.0,Female,Yes,Bachelor,New York,825.0,1
+30.0,41732.0,Female,No,High School,Los Angeles,633.0,0
+47.0,111362.0,Female,No,PhD,Los Angeles,301.0,1
+44.0,50354.0,Female,Yes,PhD,Chicago,674.0,1
+58.0,33843.0,Male,Yes,High School,New York,592.0,0
+52.0,91726.0,Male,No,PhD,Houston,617.0,0
+20.0,37640.0,Female,Yes,Master,,801.0,1
+46.0,72528.0,Female,Yes,Master,New York,680.0,1
+32.0,58413.0,Male,No,PhD,New York,313.0,1
+60.0,72638.0,Female,Yes,Master,New York,803.0,1
+22.0,72736.0,Female,No,Master,Los Angeles,530.0,0
+58.0,,Male,Yes,PhD,Los Angeles,383.0,1
+,39087.0,Female,No,Bachelor,Los Angeles,429.0,0
+,61430.0,Female,Yes,High School,Phoenix,444.0,1
+46.0,44504.0,Female,Yes,Master,Houston,327.0,1
+28.0,27114.0,Male,No,Bachelor,Houston,365.0,0
+56.0,98859.0,Male,,Master,Chicago,462.0,1
+52.0,119657.0,Male,No,Master,Los Angeles,528.0,0
+61.0,30975.0,Female,Yes,High School,Phoenix,560.0,0
+63.0,31023.0,Female,No,Master,Phoenix,748.0,0
+43.0,41447.0,Male,No,High School,Houston,723.0,1
+34.0,110469.0,Female,No,High School,Los Angeles,759.0,1
+51.0,43959.0,Female,No,High School,,600.0,0
+51.0,86203.0,Female,Yes,Bachelor,Los Angeles,602.0,1
+43.0,49703.0,,Yes,PhD,New York,586.0,1
+60.0,29337.0,Female,No,Bachelor,Los Angeles,,0
+31.0,66427.0,Male,No,PhD,New York,309.0,1
+58.0,81529.0,Female,No,PhD,New York,569.0,0
+21.0,104665.0,Male,Yes,High School,Chicago,660.0,1
+22.0,,Female,Yes,Master,Houston,556.0,1
+56.0,53307.0,Male,Yes,High School,Los Angeles,432.0,1
+36.0,47355.0,,Yes,Master,New York,575.0,1
+21.0,24835.0,Male,No,PhD,Los Angeles,812.0,0
+21.0,40159.0,Female,No,High School,Houston,,0
+47.0,67605.0,Male,No,Master,Houston,,1
+42.0,,Female,Yes,,Phoenix,420.0,1
+56.0,98752.0,Male,Yes,Master,Houston,406.0,1
+51.0,75284.0,Female,Yes,High School,Chicago,503.0,1
+52.0,77043.0,Male,No,Bachelor,New York,464.0,0
+20.0,55547.0,Male,No,Master,Phoenix,604.0,0
+38.0,117007.0,Female,Yes,Master,Chicago,796.0,1
+21.0,102844.0,Female,No,Master,Los Angeles,455.0,0
+63.0,47532.0,Male,Yes,Master,New York,666.0,1
+45.0,54349.0,Female,Yes,Master,Houston,,1
+51.0,65445.0,Male,No,,New York,633.0,0
+25.0,25713.0,Male,Yes,PhD,Los Angeles,810.0,1
+,,Male,No,Bachelor,Phoenix,592.0,0
+23.0,69407.0,Female,Yes,Bachelor,Phoenix,319.0,1
+30.0,90340.0,Male,No,Bachelor,Phoenix,581.0,1
+36.0,70990.0,Male,No,PhD,Houston,300.0,1
+57.0,95672.0,Female,,,Chicago,418.0,0
+43.0,85545.0,Female,Yes,PhD,Chicago,334.0,1
+24.0,104791.0,Female,Yes,Bachelor,New York,497.0,1
+53.0,78141.0,Female,No,Master,,784.0,1
+25.0,43793.0,,No,Master,Phoenix,358.0,0
+41.0,76570.0,Male,Yes,Bachelor,Phoenix,460.0,1
+30.0,115084.0,Male,Yes,Master,Los Angeles,505.0,1
+35.0,57892.0,Male,Yes,Bachelor,Los Angeles,311.0,1
+52.0,21015.0,Female,No,Master,Phoenix,789.0,0
+28.0,81813.0,Male,,,Phoenix,575.0,1
+25.0,47712.0,Male,Yes,High School,Houston,541.0,1
+,28415.0,Female,No,High School,Chicago,515.0,0
+48.0,82292.0,Male,Yes,PhD,Los Angeles,550.0,1
+22.0,,,Yes,PhD,Chicago,425.0,0
+,24158.0,Male,Yes,Bachelor,Houston,516.0,1
+55.0,,Male,No,Bachelor,,605.0,0
+38.0,40309.0,Male,No,Bachelor,Chicago,484.0,0
+45.0,26970.0,Male,No,Master,Phoenix,338.0,0
+22.0,92474.0,Female,No,Bachelor,,522.0,0
+38.0,106704.0,Female,No,PhD,New York,483.0,1
+39.0,66540.0,Male,No,High School,Chicago,,1
+51.0,40384.0,Male,No,Master,Chicago,726.0,0
+26.0,38017.0,Female,Yes,Bachelor,Phoenix,477.0,1
+60.0,95880.0,Male,Yes,Master,,727.0,1
+52.0,28702.0,Male,,,New York,,0
+59.0,20384.0,Male,Yes,Bachelor,Phoenix,450.0,0
+58.0,20404.0,Female,Yes,Master,Los Angeles,683.0,1
+37.0,60943.0,Male,No,High School,Los Angeles,607.0,1
+,67926.0,Female,Yes,PhD,New York,635.0,1
+20.0,49189.0,Male,Yes,PhD,Houston,674.0,1
+30.0,32763.0,Female,Yes,High School,Phoenix,307.0,1
+47.0,,Female,Yes,Master,Chicago,640.0,1
+44.0,80100.0,Male,Yes,Bachelor,New York,428.0,1
+42.0,118142.0,Female,No,Master,Houston,,1
+50.0,29860.0,Male,No,High School,Chicago,657.0,1
+49.0,100642.0,Female,No,,Los Angeles,816.0,1
+61.0,70612.0,Male,Yes,PhD,Los Angeles,794.0,1
+54.0,43574.0,Male,No,Master,Chicago,385.0,0
+26.0,43524.0,Female,Yes,High School,New York,474.0,1
+35.0,89172.0,Male,Yes,PhD,Los Angeles,492.0,1
+45.0,30916.0,Male,Yes,Master,Phoenix,610.0,1
+21.0,24809.0,Female,Yes,Master,Chicago,418.0,0
+20.0,52201.0,,No,PhD,Chicago,517.0,0
+31.0,73330.0,Male,No,Bachelor,Los Angeles,,1
+24.0,33456.0,Female,Yes,PhD,New York,713.0,1
+56.0,76397.0,Female,No,Bachelor,Phoenix,,0
+51.0,58765.0,Male,Yes,High School,New York,444.0,1
+28.0,54816.0,Male,No,,,837.0,1
+60.0,65106.0,Female,No,PhD,Houston,602.0,0
+54.0,73932.0,Female,Yes,PhD,Los Angeles,644.0,1
+38.0,37100.0,Male,No,High School,Los Angeles,300.0,0
+35.0,77091.0,Female,Yes,,Los Angeles,446.0,1
+22.0,41949.0,Male,No,High School,,586.0,0
+39.0,90080.0,Male,Yes,PhD,New York,352.0,1
+43.0,57744.0,Male,Yes,High School,New York,603.0,1
+52.0,65543.0,Male,No,PhD,,368.0,0
+43.0,112193.0,Male,No,PhD,Phoenix,660.0,1
+30.0,56187.0,Female,Yes,High School,New York,519.0,1
+27.0,27239.0,Female,No,Bachelor,Houston,460.0,0
+55.0,34489.0,Female,No,Master,Chicago,388.0,0
+57.0,78017.0,Female,Yes,High School,Chicago,458.0,1
+59.0,81877.0,Male,Yes,Master,Chicago,788.0,1
+39.0,63125.0,Male,No,High School,Phoenix,623.0,1
+54.0,69922.0,Male,,Master,Los Angeles,680.0,1
+44.0,114074.0,Male,Yes,Bachelor,Houston,401.0,1
+54.0,52049.0,Female,Yes,Bachelor,,793.0,1
+44.0,57131.0,Male,No,High School,Houston,318.0,1
+48.0,62944.0,Male,No,PhD,Houston,753.0,1
+37.0,93963.0,Female,Yes,Master,Los Angeles,781.0,1
+37.0,44285.0,Female,No,PhD,Chicago,696.0,1
+21.0,57626.0,Female,Yes,,Los Angeles,578.0,1
+54.0,62808.0,Female,No,PhD,Phoenix,664.0,1
+35.0,108464.0,Male,Yes,Bachelor,Phoenix,630.0,1
+60.0,73871.0,Male,Yes,High School,Phoenix,,1
+55.0,39198.0,Female,No,High School,Los Angeles,754.0,0
+52.0,39758.0,Male,Yes,Bachelor,Houston,364.0,0
+23.0,35254.0,Male,No,Bachelor,Houston,375.0,0
+52.0,64238.0,Male,No,High School,New York,442.0,0
+,21252.0,Female,Yes,PhD,Phoenix,772.0,1
+40.0,59764.0,Male,Yes,,Houston,716.0,1
+,97709.0,Female,No,Master,New York,604.0,1
+27.0,57441.0,Male,Yes,Master,,796.0,1
+26.0,112234.0,Male,Yes,PhD,Phoenix,590.0,1
+22.0,73682.0,Male,Yes,High School,Chicago,401.0,1
+36.0,79494.0,Female,Yes,Bachelor,Phoenix,566.0,1
+52.0,101317.0,Male,Yes,High School,Los Angeles,302.0,1
+31.0,85215.0,Female,No,PhD,Houston,384.0,1
+41.0,98587.0,Female,No,,Houston,627.0,1
+41.0,26949.0,Female,Yes,PhD,Los Angeles,749.0,1
+49.0,75393.0,,Yes,Master,Los Angeles,753.0,1
+57.0,93553.0,Male,Yes,Master,Chicago,520.0,1
+57.0,26941.0,Male,No,PhD,Houston,,0
+64.0,45934.0,Male,Yes,Bachelor,Houston,311.0,0
+,43386.0,Female,No,Bachelor,Chicago,432.0,0
+46.0,81886.0,Female,No,High School,New York,603.0,1
+46.0,95745.0,Female,No,Master,Chicago,592.0,1
+53.0,103251.0,Male,Yes,High School,Phoenix,599.0,1
+40.0,114456.0,Female,No,High School,Houston,342.0,1
+49.0,73413.0,Male,Yes,PhD,Los Angeles,642.0,1
+52.0,76800.0,Female,No,PhD,Phoenix,625.0,0
+47.0,117239.0,Male,,High School,Houston,797.0,1
+52.0,62318.0,Male,No,,Chicago,663.0,1
+24.0,90173.0,Female,Yes,PhD,Phoenix,726.0,1
+38.0,90390.0,Female,No,High School,Houston,320.0,1
+23.0,72329.0,Female,Yes,High School,New York,706.0,1
+54.0,63088.0,Female,Yes,High School,,635.0,1
+36.0,59811.0,Male,,High School,Los Angeles,416.0,1
+63.0,75479.0,Female,Yes,High School,Houston,423.0,1
+,105392.0,Female,No,High School,New York,698.0,1
+49.0,107369.0,Female,No,PhD,Chicago,350.0,1
+48.0,39963.0,Male,Yes,Master,Houston,623.0,1
+25.0,75123.0,Male,No,High School,Chicago,440.0,1
+54.0,112705.0,Female,Yes,,Chicago,769.0,1
+60.0,93477.0,Male,Yes,PhD,New York,633.0,1
+56.0,34388.0,Female,,PhD,Houston,672.0,0
+43.0,25569.0,Male,Yes,High School,Phoenix,793.0,1
+48.0,89836.0,Male,Yes,PhD,New York,838.0,1
+50.0,56586.0,Male,No,High School,New York,455.0,1
+54.0,32015.0,Male,Yes,Master,Houston,590.0,0
+52.0,65002.0,Female,Yes,Master,Houston,443.0,1
+40.0,26254.0,Female,Yes,PhD,Chicago,405.0,1
+51.0,37144.0,Female,Yes,PhD,Houston,719.0,1
+42.0,44214.0,Male,No,Bachelor,Chicago,301.0,0
+52.0,100719.0,Female,No,PhD,New York,389.0,0
+22.0,91774.0,Female,No,Bachelor,Los Angeles,644.0,0
+37.0,26090.0,Female,Yes,Master,Phoenix,649.0,1
+44.0,31637.0,Male,Yes,Master,New York,758.0,1
+,42415.0,Male,No,High School,Houston,562.0,0
+50.0,44071.0,Male,Yes,,Phoenix,650.0,1
+22.0,78243.0,Female,Yes,Bachelor,Los Angeles,407.0,1
+59.0,,Female,Yes,PhD,Los Angeles,338.0,1
+43.0,103807.0,Female,Yes,High School,Chicago,458.0,1
+51.0,53434.0,,No,Bachelor,Phoenix,611.0,0
+41.0,89724.0,Male,No,PhD,Chicago,540.0,1
+42.0,95697.0,Female,No,High School,New York,744.0,1
+21.0,48732.0,Male,,Master,Phoenix,,0
+46.0,31314.0,Male,No,Bachelor,New York,335.0,0
+61.0,,Male,No,PhD,Chicago,383.0,0
+21.0,77108.0,Male,Yes,High School,Phoenix,,1
+45.0,,Female,Yes,High School,Chicago,684.0,1
+36.0,107505.0,Male,No,Master,Phoenix,471.0,1
+59.0,56668.0,Male,No,PhD,Chicago,675.0,1
+52.0,43061.0,Male,No,Master,Los Angeles,661.0,0
+28.0,99252.0,Male,No,Master,Chicago,440.0,1
+62.0,59749.0,Female,Yes,PhD,Los Angeles,417.0,1
+58.0,36907.0,Female,No,PhD,Chicago,576.0,0
+48.0,38777.0,Male,No,PhD,Phoenix,519.0,0
+61.0,113229.0,Male,Yes,Bachelor,Phoenix,325.0,1
+45.0,71745.0,Male,No,PhD,Phoenix,820.0,1
+54.0,111865.0,Male,Yes,High School,Houston,309.0,1
+44.0,101818.0,Male,Yes,Master,New York,677.0,1
+43.0,43624.0,Male,Yes,Bachelor,Phoenix,451.0,1
+32.0,,Female,No,PhD,Los Angeles,348.0,0
+26.0,30488.0,Male,No,Bachelor,Phoenix,453.0,0
+55.0,42574.0,Female,Yes,PhD,Houston,592.0,0
+64.0,25240.0,Female,No,Bachelor,Los Angeles,,0
+39.0,63221.0,Male,No,Master,Houston,830.0,1
+20.0,30478.0,,Yes,Master,Los Angeles,359.0,0
+27.0,75645.0,Female,Yes,High School,Chicago,466.0,1
+35.0,39262.0,,No,High School,New York,501.0,0
+33.0,72796.0,Female,Yes,PhD,New York,445.0,1
+31.0,24432.0,Female,No,Master,Houston,738.0,1
+42.0,115257.0,Female,No,Bachelor,New York,541.0,1
+34.0,84291.0,Male,No,Bachelor,Houston,782.0,1
+47.0,99104.0,Female,No,Bachelor,Houston,407.0,1
+53.0,79399.0,Female,Yes,High School,Houston,525.0,1
+21.0,99714.0,Female,Yes,Bachelor,New York,731.0,1
+51.0,70428.0,Male,Yes,High School,,718.0,1
+42.0,107731.0,Female,Yes,High School,New York,754.0,1
+41.0,20302.0,Male,No,PhD,Houston,459.0,0
+44.0,102558.0,Female,No,Bachelor,Phoenix,,1
+41.0,20055.0,Male,Yes,Bachelor,Houston,376.0,1
+41.0,28717.0,Male,No,Master,Los Angeles,808.0,1
+61.0,48699.0,Female,No,PhD,Houston,740.0,0
+25.0,93686.0,Female,No,Master,Chicago,553.0,1
+34.0,87661.0,Male,Yes,PhD,Houston,619.0,1
+62.0,64247.0,Female,Yes,Bachelor,Los Angeles,562.0,1
+56.0,36748.0,Male,Yes,High School,Los Angeles,673.0,1
+52.0,24621.0,,No,High School,New York,466.0,0
+27.0,35034.0,Male,,High School,Phoenix,758.0,1
+,,Male,Yes,High School,Houston,579.0,0
+63.0,25122.0,Male,Yes,High School,New York,601.0,0
+,38030.0,Female,Yes,Master,Phoenix,830.0,1
+58.0,102838.0,Male,Yes,PhD,Houston,517.0,1
+23.0,104717.0,Male,Yes,Bachelor,Chicago,401.0,1
+25.0,75658.0,Female,No,Master,Houston,587.0,1
+64.0,58638.0,Male,No,PhD,Los Angeles,466.0,0
+51.0,87067.0,Female,Yes,High School,Los Angeles,335.0,1
+,108869.0,Female,Yes,PhD,Chicago,652.0,1
+54.0,54674.0,Female,No,PhD,New York,372.0,0
+59.0,55854.0,,No,High School,Phoenix,652.0,1
+35.0,66271.0,Male,Yes,High School,Houston,369.0,1
+,,Male,,High School,Los Angeles,724.0,1
+61.0,58518.0,Female,Yes,Bachelor,New York,816.0,1
+49.0,30267.0,Male,Yes,High School,Chicago,727.0,1
+38.0,110825.0,Female,No,Bachelor,Los Angeles,838.0,1
+36.0,21062.0,Male,Yes,High School,Chicago,459.0,1
+38.0,70448.0,Female,Yes,Bachelor,Houston,448.0,1
+47.0,115462.0,Male,Yes,PhD,Phoenix,529.0,1
+45.0,26229.0,Male,Yes,Master,,366.0,1
+56.0,76793.0,Male,,PhD,,680.0,1
+45.0,67915.0,Female,No,PhD,Houston,357.0,1
+42.0,24632.0,Female,No,High School,New York,558.0,0
+,23596.0,Male,Yes,Bachelor,Phoenix,641.0,1
+31.0,26168.0,,Yes,Master,Los Angeles,429.0,1
+20.0,,Female,No,High School,Phoenix,471.0,0
+20.0,93794.0,Female,Yes,High School,Los Angeles,508.0,1
+53.0,102152.0,Female,Yes,High School,Phoenix,653.0,1
+51.0,46734.0,Male,,PhD,Chicago,770.0,0
+44.0,26371.0,Female,No,Bachelor,Los Angeles,415.0,0
+59.0,46069.0,Male,No,Bachelor,Phoenix,563.0,0
+64.0,99905.0,Female,No,Master,New York,741.0,1
+20.0,32910.0,Male,Yes,Bachelor,Chicago,847.0,1
+35.0,93479.0,Female,Yes,Bachelor,Chicago,752.0,1
+58.0,97735.0,Female,No,High School,New York,776.0,1
+24.0,101264.0,Female,Yes,High School,Phoenix,586.0,1
+41.0,43275.0,Female,No,PhD,Houston,602.0,0
+48.0,92274.0,Female,No,High School,New York,610.0,1
+22.0,101449.0,Male,Yes,High School,Phoenix,507.0,1
+31.0,80004.0,Female,No,High School,New York,745.0,1
+45.0,,Female,Yes,High School,New York,,1
+35.0,104659.0,Female,Yes,PhD,Los Angeles,,1
+56.0,74553.0,Male,Yes,High School,Phoenix,699.0,1
+41.0,68447.0,Female,Yes,Master,Houston,814.0,1
+48.0,54529.0,Male,No,Master,Los Angeles,841.0,1
+33.0,95703.0,Female,Yes,Master,New York,536.0,1
+47.0,96090.0,Female,No,Master,New York,578.0,1
+24.0,37260.0,,No,High School,New York,647.0,0
+49.0,23812.0,Female,No,Master,Phoenix,403.0,0
+24.0,48024.0,Male,No,High School,Phoenix,816.0,0
+31.0,78656.0,Male,Yes,PhD,Los Angeles,547.0,1
+35.0,47285.0,Female,Yes,Master,Houston,663.0,1
+45.0,112436.0,Male,No,Bachelor,Los Angeles,620.0,1
+45.0,21605.0,Female,No,Master,Chicago,585.0,0
+40.0,91158.0,Female,Yes,Master,New York,448.0,1
+58.0,92303.0,Male,,High School,New York,383.0,0
+55.0,47139.0,Male,Yes,Master,New York,705.0,1
+52.0,97149.0,Male,No,Bachelor,Los Angeles,755.0,1
+49.0,76138.0,Male,Yes,High School,Los Angeles,460.0,1
+56.0,96125.0,Female,No,High School,New York,759.0,1
+42.0,,Female,No,PhD,Los Angeles,849.0,1
+29.0,105655.0,,Yes,PhD,Phoenix,799.0,1
+24.0,47446.0,Female,No,Master,Phoenix,808.0,0
+55.0,33046.0,Female,No,,Los Angeles,780.0,0
+53.0,44818.0,Female,Yes,PhD,New York,413.0,0
+50.0,24324.0,Female,No,PhD,Los Angeles,660.0,1
+29.0,96323.0,Male,Yes,High School,Los Angeles,,1
+38.0,29111.0,Male,Yes,High School,,748.0,1
+51.0,58110.0,Female,No,High School,Chicago,479.0,0
+20.0,36389.0,Male,No,PhD,Phoenix,706.0,0
+,61427.0,Male,No,High School,Houston,495.0,0
+,99579.0,Male,No,PhD,,765.0,1
+23.0,48746.0,Female,No,High School,Chicago,610.0,0
+35.0,107886.0,Female,No,High School,Los Angeles,561.0,1
+43.0,20117.0,Female,No,Bachelor,Chicago,718.0,1
+35.0,,Male,Yes,Master,Chicago,705.0,1
+21.0,33234.0,Female,No,PhD,New York,442.0,0
+47.0,73441.0,Female,Yes,Bachelor,Phoenix,641.0,1
+,20846.0,Male,No,High School,Houston,615.0,0
+46.0,30954.0,Female,No,PhD,Los Angeles,400.0,0
+39.0,99239.0,Female,Yes,High School,Houston,543.0,1
+43.0,66514.0,Male,No,Master,Houston,789.0,1
+31.0,108236.0,Male,No,Bachelor,Phoenix,311.0,1
+,117579.0,Male,Yes,Master,Houston,538.0,1
+52.0,,Female,,Bachelor,Houston,341.0,0
+52.0,50105.0,Female,No,High School,Chicago,728.0,1
+62.0,62101.0,Female,No,Master,Phoenix,457.0,0
+56.0,84323.0,Male,Yes,Master,New York,515.0,1
+31.0,111922.0,Male,No,High School,Los Angeles,761.0,1
+22.0,78067.0,Female,No,Master,Houston,433.0,0
+20.0,69376.0,Female,No,PhD,,366.0,0
+52.0,65587.0,Male,No,Bachelor,New York,306.0,0
+59.0,56976.0,Male,,Bachelor,Los Angeles,825.0,1
+29.0,87584.0,Male,,Bachelor,New York,372.0,1
+62.0,98477.0,Male,No,PhD,,698.0,1
+63.0,62533.0,Female,No,Bachelor,Houston,704.0,1
+48.0,21828.0,Male,Yes,High School,New York,429.0,1
+32.0,21917.0,Female,Yes,Master,Los Angeles,765.0,1
+31.0,40618.0,Female,No,PhD,Houston,505.0,0
+50.0,52254.0,Female,Yes,Bachelor,Chicago,565.0,1
+21.0,67362.0,Male,No,High School,Houston,836.0,1
+54.0,40128.0,Male,Yes,Master,New York,552.0,0
